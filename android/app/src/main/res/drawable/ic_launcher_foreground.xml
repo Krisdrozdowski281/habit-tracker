@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher mark: a lime tick in a black circle, kept inside the adaptive icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#0B0B0B"
+        android:pathData="M54,54m-26,0a26,26 0,1 1,52 0a26,26 0,1 1,-52 0" />
+    <path
+        android:pathData="M41.9,55l8.3,8.3l16.3,-18"
+        android:strokeColor="#C8F031"
+        android:strokeWidth="6.9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
